@@ -1,0 +1,225 @@
+/*
+//DIVISIBILITY OF 7:
+
+#include<stdio.h>
+void main(){
+    int num;
+
+    printf("Enter the number ");
+    scanf("%d",&num);
+
+    if(num%7==0) {
+        printf("This number is divisible by 7");
+    }
+    else{
+        prntf("This number is not divisible by 7");
+    }
+}
+*/
+
+// PRINT ANY TEXT:
+
+#include<stdio.h>
+void main(){
+    char name[30];
+    printf("Enter your name: ");
+    scanf("%s",&name);
+    printf("Your name is: %s",name);
+}
+
+/*
+#include<stdio.h>
+void main(){
+    int a, b;
+    printf("Enter first number ");
+    scanf("%d",&a);
+    printf("Enter second number ");
+    scanf("%d",&b);
+    printf("%d",a+b);
+    
+}
+*/
+
+// Sum of two number
+/*
+#include<stdio.h>
+void main(){
+    int a, b,c;
+    printf("Enter first number ");
+    scanf("%d",&a);
+    printf("Enter second number ");
+    scanf("%d",&b);
+    c = a*b;
+    printf("Product is:%d",c);
+}
+*/
+
+
+//  Area of circele 
+
+/*
+#include<stdio.h>
+void main(){
+    int r,area;
+    printf("Enter the radius ");
+    scanf("%d",&r);
+    area = 3.14*r*r;
+    printf("area is: %d ",area);
+}
+*/
+
+// this is for Simple interest 
+/*
+#include<stdio.h>
+void main(){
+       float p,r,t,si;
+       printf("Enter the principle ");
+       scanf("%f",&p);
+       printf("Enter the rate ");
+       scanf("%f",&r);
+       printf("Enter the time ");
+       scanf("%f",&t);
+
+       si=(p*r*t)/100;
+       printf("Simple Interest=%.2f",si);
+
+}
+*/
+
+// to cheeck weather the last digit 4 or not 
+
+// #include<stdio.h>
+// void main(){
+//     int num;
+//     printf("enter the number ");
+//     scanf("%d",&num);
+//     if(num%10==4){
+//         printf("last digit is 4");
+//     }
+//     else{
+//         printf("last digit is not 4");
+//     }
+// }
+
+// This is for factorial
+/*
+#include<stdio.h>
+int main(){
+    int n,i;
+    int fact=1;
+    
+    printf(" Enter the number ");
+    scanf("%d",&n);
+    
+    for(i=1;i<=n;i++){
+        fact=fact*i;
+    }
+    printf("factorial is= %d",fact);
+    return 0;
+}
+*/
+
+//This is for reverse
+/*
+#include<stdio.h>
+void main(){
+    int n, rev=0;
+    
+    printf("Enter the number ");
+    scanf("%d",&n);
+    
+    while(n!=0){
+        rev=rev*10+(n%10);
+        n=n/10;
+    }
+    printf("reverse number=%d",rev);
+    
+}
+*/
+
+// this for palindrome
+/*
+#include<stdio.h>
+int main(){
+    int n, rev=0;
+    
+    printf("Enter the number ");
+    scanf("%d",&n);
+                 int b=n;
+    while(n!=0){
+        rev=rev*10+(n%10);
+        n=n/10;
+    }
+    if(b==rev){
+        printf("It is palindrom");
+    }
+    else{
+        printf ("It is not palindrom");
+    }
+    return 0;
+
+}
+*/
+
+//  Divisible by 3 and last digit is 4
+/*
+#include<stdio.h>
+void main(){
+    int num;
+    printf("Enter the number ");
+    scanf("%d",&num);
+
+    if(num%3==0 && num%10==4){
+        printf("Entered number is divisible by 3 and last digit is 4 ");
+    }
+    else{
+        printf("Entered number is not satisfy the given condition ");
+    }
+}
+*/
+
+//divisible by 5 or last digit is 6
+/*
+#include<stdio.h>
+void main(){
+    int num;
+    printf("Enter the number");
+    scanf("%d",&num);
+
+    if(num%5==0 || num%10==6){
+        printf("Entered number is divisible by 5 or last digit is 6");
+    }
+    else{
+        printf("Entered number is not satisfy the given condition");
+    }
+}
+*/
+
+
+// Volume of cylinder 
+/*
+#include<stdio.h>
+void main(){
+    float v,r,h;
+    printf("Enter the radius ");
+    scanf("%f",&r);
+
+    printf("Enter the height ");
+    scanf("%f",&h);
+
+    v=3.14*r*r*h;
+    printf("Volume of cylinder =%.2f",v);
+}
+*/
+
+//Area of square
+
+#include<stdio.h>
+void main(){
+    float area,s;
+    printf("Enter the side ");
+    scanf("%f",&s);
+
+    area=s*s;
+    printf("Area of square=%.2f",area);
+}
